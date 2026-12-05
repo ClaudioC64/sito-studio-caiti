@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servizi · Studio Caiti, commercialista a Modena</title>
+<meta name="robots" content="index,follow">
+<meta name="description" content="Consulenza fiscale e tributaria, contabilità ordinaria e semplificata, modello 730, Redditi, IVA, IRAP, revisione legale dei conti ed enti locali a Modena.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:200 900;font-display:swap;src:url(/fonts/source-sans-3.woff2) format("woff2")}
+@font-face{font-family:Spectral;font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/spectral-500.woff2) format("woff2")}
+@font-face{font-family:Spectral;font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/spectral-600.woff2) format("woff2")}
+</style>
+<style>
+/* VOICE formale, sobrio, affidabile: pochi colori, molta aria
+   IDEA la carta intestata di uno studio professionale modenese: intestazione, registro, timbro
+   PICTURE profilo di Modena (Ghirlandina e Duomo) in pietra e mattone, in fondo un registro aperto
+   COLOUR bianco, inchiostro blu-ardesia #1d2b3a, pietra #e9e4da, mattone #a5402d come unico accento
+   TYPE Spectral 600 per i titoli + Source Sans 3 per il testo
+   LAYOUT intestazione con nav; scena a tutta larghezza col nome nell'angolo; sotto, colonne di contenuto; al telefono tutto in colonna */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14191f);--ink:light-dark(#1d2b3a,#e8e6e1);--soft:light-dark(#4a5866,#aeb6bf);--stone:light-dark(#e9e4da,#232a32);--line:light-dark(#d8d2c6,#36404b);--brick:light-dark(#a5402d,#e0846f);--band:light-dark(#1d2b3a,#0d1116);--onband:#f3efe7;--hl:light-dark(#fff1b8,#5a4b12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--brick)}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:.5em}
+h3{font-size:22px;margin-bottom:.4em}
+p{margin:0 0 1em;max-width:68ch}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.preview{background:var(--hl);color:var(--ink);font-size:15px;padding:10px max(5vw,16px);text-align:center}
+.preview b{font-weight:600}
+.tbc{background:var(--hl);border-bottom:2px dotted var(--brick);padding:0 4px;border-radius:2px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:12px max(5vw,16px);max-width:calc(1240px + 10vw);margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand svg{flex:none}
+.brand b{font-family:Spectral,Georgia,serif;font-size:20px;font-weight:600;display:block;line-height:1.1}
+.brand small{font-size:14px;color:var(--soft)}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--ink);text-decoration:none;padding:10px 14px;border-radius:4px;font-weight:600;font-size:16px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{background:var(--stone)}
+nav a[aria-current=page]{color:var(--brick);box-shadow:inset 0 -2px 0 var(--brick);border-radius:0}
+a:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr);background:var(--stone);min-height:min(78svh,620px)}
+.hero .cap{align-self:center;padding:clamp(32px,5vw,72px) clamp(20px,4vw,56px) clamp(32px,5vw,72px) max(5vw,16px)}
+.hero .cap p{font-size:19px;color:var(--soft);margin-top:.6em}
+.photo-hero{position:relative;margin:0;min-height:320px}
+.photo-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+.photo-hero figcaption{position:absolute;right:8px;bottom:8px;font-size:13px;background:rgba(0,0,0,.55);color:#fff;padding:3px 8px;border-radius:3px}
+.photo-hero figcaption a{color:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:10px 20px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--brick)}
+.btn.p{background:var(--brick);color:#fff}
+.btn.s{color:var(--brick);background:transparent}
+.cred{background:var(--band);color:var(--onband)}
+.cred .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px 40px}
+.cred div{border-left:2px solid var(--brick);padding-left:16px}
+.cred b{display:block;font-family:Spectral,Georgia,serif;font-size:21px;font-weight:600}
+.cred span{font-size:15px;opacity:.85}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px 56px}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.svc a,.svc article{background:var(--bg);padding:24px;color:var(--ink);text-decoration:none;display:block}
+.svc a:hover h3{color:var(--brick)}
+.svc svg,.sv svg{display:block;margin-bottom:14px}
+.svc p{font-size:16px;color:var(--soft);margin:0}
+.lead{font-size:20px;color:var(--soft);max-width:60ch}
+.sv{display:grid;grid-template-columns:72px minmax(0,1fr);gap:8px 28px;padding-block:32px;border-top:1px solid var(--line)}
+.sv ul{margin:0;padding-left:1.1em;columns:2 280px;column-gap:40px}
+.sv li{margin-bottom:6px;break-inside:avoid}
+.stamp{border:2px solid var(--brick);color:var(--brick);border-radius:6px;padding:16px 20px;display:inline-block;font-family:Spectral,Georgia,serif;transform:rotate(-1.5deg);margin-top:8px}
+.stamp b{display:block;font-size:20px}
+.facts{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 24px}
+.facts dt{color:var(--soft);font-size:15px;padding-top:2px}
+.facts dd{margin:0;font-weight:600}
+.facts dd a{overflow-wrap:anywhere}
+.nowrap{white-space:nowrap}
+.card{background:var(--stone);border-radius:6px;padding:24px}
+.map{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line)}
+.note{font-size:15px;color:var(--soft)}
+.closing{background:var(--stone)}
+.closing .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+footer{background:var(--band);color:var(--onband);font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px 40px}
+footer a{color:var(--onband)}
+footer b{display:block;font-family:Spectral,Georgia,serif;font-size:18px;margin-bottom:6px}
+footer .tbc{color:var(--ink)}
+.ill{display:block;width:100%;height:auto;border-radius:6px}
+.photo{position:relative;margin-bottom:20px}
+.photo figcaption{position:absolute;left:12px;bottom:12px;font-size:14px}
+.wa{position:fixed;right:16px;bottom:16px;z-index:6;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 16px;border-radius:24px;background:#1f7a4d;color:#fff;font-weight:600;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.wa:hover{background:#18633e}
+@media(max-width:600px){.wa span{display:none}.wa{padding:12px}}
+
+@media(max-width:720px){.hero{grid-template-columns:1fr;min-height:0}.hero .cap{padding:28px max(5vw,16px)}.photo-hero{min-height:280px;order:-1}nav a{padding:8px 10px;font-size:15px}.sv{grid-template-columns:1fr}.facts{grid-template-columns:1fr;gap:2px}.facts dd{margin-bottom:10px}}
+@media(prefers-reduced-motion:no-preference){.sun{animation:rise 2.4s ease-out both}}
+@keyframes rise{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+</style>
+<link rel="canonical" href="https://www.studiocaiti-commercialista.it/servizi/">
+<meta property="og:title" content="Servizi · Studio Caiti, commercialista a Modena">
+<meta property="og:description" content="Consulenza fiscale e tributaria, contabilità ordinaria e semplificata, modello 730, Redditi, IVA, IRAP, revisione legale dei conti ed enti locali a Modena.">
+<meta property="og:image" content="https://www.studiocaiti-commercialista.it/img/ghirlandina-duomo.jpg">
+<meta property="og:url" content="https://www.studiocaiti-commercialista.it/servizi/">
+<meta property="og:locale" content="it_IT">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AccountingService", "@id": "https://www.studiocaiti-commercialista.it/#studio", "name": "Studio Dott. Claudio Caiti - Commercialista", "description": "Dottore Commercialista e Revisore Legale a Modena", "url": "https://www.studiocaiti-commercialista.it/", "image": "https://www.studiocaiti-commercialista.it/img/ghirlandina-duomo.jpg", "telephone": "+39 059 223828", "vatID": "IT04059020364", "address": {"@type": "PostalAddress", "streetAddress": "Viale Reiter 54", "postalCode": "41121", "addressLocality": "Modena", "addressRegion": "MO", "addressCountry": "IT"}, "areaServed": {"@type": "City", "name": "Modena"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "13:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "15:00", "closes": "19:00"}], "founder": {"@type": "Person", "name": "Claudio Caiti", "jobTitle": "Dottore Commercialista e Revisore Legale", "alumniOf": "Università di Modena e Reggio Emilia"}, "knowsAbout": ["Consulenza fiscale e tributaria", "Contabilità", "Dichiarazioni", "Revisione legale dei conti"]}</script>
+</head>
+<body>
+
+<header>
+ <div class="bar">
+  <a class="brand" href="/" aria-label="Studio Dott. Claudio Caiti, home">
+   <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect x="1" y="1" width="42" height="42" rx="4" fill="none" stroke="var(--brick)" stroke-width="2"/><text x="22" y="29" text-anchor="middle" font-family="Spectral,Georgia,serif" font-weight="600" font-size="19" fill="var(--ink)">CC</text></svg>
+   <span><b>Dott. Claudio Caiti</b><small>Dottore Commercialista · Revisore Legale</small></span>
+  </a>
+  <nav aria-label="Menu principale">
+   <a href="/">Home</a><a href="/chi-sono/">Chi sono</a><a href="/servizi/" aria-current="page">Servizi</a><a href="/contatti/">Contatti</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="page" id="v-servizi" data-v="servizi">
+ <div class="band">
+  <div class="wrap">
+   <div class="grid2" style="align-items:center;margin-bottom:24px">
+    <div><h1 style="margin-bottom:.4em">Servizi</h1>
+    <p class="lead">Lo studio offre assistenza completa negli adempimenti fiscali e contabili e svolge incarichi di revisione legale dei conti.</p></div>
+    <svg class="ill cal" viewBox="0 0 600 300" role="img" aria-label="Illustrazione: calendario delle scadenze fiscali"></svg>
+   </div>
+   <div id="svc-full"><div class="sv" id="fiscale"><div><svg width="56" height="56" viewBox="0 0 68 68" fill="none" stroke="var(--brick)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 54h44M20 54V26M36 54V26M52 54V26M10 26h52L36 10Z"/></svg></div><div><h2 style="font-size:28px">Consulenza fiscale e tributaria</h2><p>Scelte fiscali consapevoli, rapporti con l'Agenzia delle Entrate e assistenza nelle controversie.</p><ul><li>Scelta del regime fiscale più adatto (ordinario, semplificato, forfettario)</li><li>Pianificazione fiscale per famiglie, professionisti e imprese</li><li>Consulenza IVA e operazioni con l'estero</li><li>Gestione di avvisi bonari, cartelle e controlli</li><li>Ravvedimento operoso e definizioni agevolate</li><li>Interpelli e assistenza nel contenzioso tributario</li></ul></div></div><div class="sv" id="contabilita"><div><svg width="56" height="56" viewBox="0 0 68 68" fill="none" stroke="var(--brick)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="10" width="44" height="50" rx="2"/><path d="M34 10v50M18 22h10M18 32h10M18 42h10M40 22h10M40 32h10M40 42h10"/></svg></div><div><h2 style="font-size:28px">Contabilità</h2><p>Tenuta della contabilità ordinaria e semplificata, dalla fattura al bilancio.</p><ul><li>Contabilità ordinaria e semplificata</li><li>Fatturazione elettronica e conservazione</li><li>Liquidazioni e versamenti IVA periodici</li><li>Registri IVA e libri contabili</li><li>Bilancio d'esercizio e nota integrativa</li><li>Deposito del bilancio al Registro delle Imprese</li></ul></div></div><div class="sv" id="dichiarazioni"><div><svg width="56" height="56" viewBox="0 0 68 68" fill="none" stroke="var(--brick)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h28l10 10v42H18Z"/><path d="M46 8v10h10M26 32h22M26 40h22M26 48h14"/></svg></div><div><h2 style="font-size:28px">Dichiarazioni</h2><p>Predisposizione e invio telematico delle dichiarazioni fiscali, con calendario delle scadenze.</p><ul><li>Modello 730 e Redditi Persone Fisiche</li><li>Redditi Società di persone e di capitali</li><li>Dichiarazione IVA e IRAP</li><li>Modello 770 e Certificazione Unica</li><li>IMU, calcolo dei tributi e modelli F24</li><li>Successioni e dichiarazioni di successione</li></ul></div></div><div class="sv" id="revisione"><div><svg width="56" height="56" viewBox="0 0 68 68" fill="none" stroke="var(--brick)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="30" cy="30" r="17"/><path d="M42 42l16 16M22 30l6 6 10-12"/></svg></div><div><h2 style="font-size:28px">Revisione legale dei conti</h2><p>Incarichi di revisore unico e di sindaco per le società tenute al controllo dei conti.</p><ul><li>Revisore unico nelle S.r.l. obbligate alla nomina (art. 2477 c.c.)</li><li>Componente di collegio sindacale</li><li>Revisore dei conti negli enti locali</li><li>Verifiche periodiche della contabilità e di cassa</li><li>Relazione di revisione sul bilancio d'esercizio</li><li>Principi di revisione ISA Italia</li><li>Revisione volontaria e attestazioni</li></ul></div></div></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<div class="band closing">
+ <div class="wrap">
+  <div><h2 style="margin:0 0 .2em">Parliamo della vostra situazione</h2><p style="margin:0">Telefono <span class="nowrap">059 223828</span> · cellulare <span class="nowrap">347 7539676</span></p></div>
+  <a class="btn p" href="/contatti/">Contatti e indirizzo</a>
+ </div>
+</div>
+
+<footer class="band">
+ <div class="wrap">
+  <div><b>Studio Dott. Claudio Caiti</b>Dottore Commercialista e Revisore Legale<br>Viale Reiter n. 54, 41121 Modena</div>
+  <div><b>Dati professionali</b>ODCEC di Modena n. 1512<br>Revisore Legale n. 125905<br>P. IVA 04059020364<br>Polizza RC professionale AIG Europe n. IPC0015473</div>
+  <div><b>Recapiti</b>Tel. 059 223828 · Cell. 347 7539676<br><a href="mailto:dott.caiti.commercialista@gmail.com">dott.caiti.commercialista@gmail.com</a><br>PEC <a href="mailto:claudio.caiti@pec.it">claudio.caiti@pec.it</a></div>
+  <div><b>Note legali</b><a href="/privacy/">Privacy e cookie</a><br>Questo sito non usa cookie.</div>
+ </div>
+</footer>
+
+<a class="wa" href="https://wa.me/393477539676?text=Buongiorno%20Dott.%20Caiti%2C%20vorrei%20fissare%20un%20appuntamento." aria-label="Scrivi allo studio su WhatsApp"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>WhatsApp</span></a>
+
+<script>
+{
+// scena: profilo di Modena
+const sc=document.getElementById("scene");if(sc){
+let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+let g=`<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--stone)"/><stop offset="1" stop-color="var(--bg)"/></linearGradient></defs><rect width="1440" height="420" fill="url(#sky)"/>`;
+g+=`<circle class="sun" cx="1130" cy="120" r="54" fill="var(--brick)" opacity=".18"/>`;
+// tetti lontani
+let x=0,far="M0 420 ";while(x<1440){const h=250+rnd()*40,w=40+rnd()*70;far+=`L${x} ${h} L${x+w/2} ${h-14} L${x+w} ${h} `;x+=w}
+g+=`<path d="${far}L1440 420Z" fill="var(--line)" opacity=".55"/>`;
+// Duomo
+g+=`<g transform="translate(860 0)"><path d="M0 420V265L90 215L180 265V420Z" fill="var(--soft)" opacity=".35"/><path d="M90 215L180 265V420H90Z" fill="var(--ink)" opacity=".12"/><circle cx="90" cy="285" r="18" fill="none" stroke="var(--bg)" stroke-width="4" opacity=".7"/>${[20,50,130,160].map(a=>`<rect x="${a}" y="320" width="12" height="50" rx="6" fill="var(--bg)" opacity=".5"/>`).join("")}</g>`;
+// Ghirlandina
+g+=`<g transform="translate(1060 0)"><rect x="0" y="150" width="56" height="270" fill="var(--bg)"/><rect x="28" y="150" width="28" height="270" fill="var(--ink)" opacity=".14"/>${[190,240,290].map(y=>`<rect x="4" y="${y}" width="48" height="3" fill="var(--line)"/><rect x="18" y="${y+14}" width="7" height="22" rx="3.5" fill="var(--ink)" opacity=".35"/><rect x="31" y="${y+14}" width="7" height="22" rx="3.5" fill="var(--ink)" opacity=".45"/>`).join("")}<path d="M-4 150h64l-8-26H4Z" fill="var(--bg)"/><path d="M6 124h44l-22-34Z" fill="var(--bg)"/><path d="M28 90l22 34H28Z" fill="var(--ink)" opacity=".14"/><path d="M14 90 L28 18 L42 90Z" fill="var(--bg)"/><path d="M28 18L42 90H28Z" fill="var(--ink)" opacity=".16"/><rect x="0" y="150" width="56" height="270" fill="none" stroke="var(--line)"/></g>`;
+// case vicine in mattone
+x=-20;let near="";while(x<1440){const w=70+rnd()*90,h=330+rnd()*30;if(!(x>840&&x<1140)){near+=`<rect x="${x}" y="${h}" width="${w}" height="${420-h}" fill="var(--brick)" opacity="${(.22+rnd()*.14).toFixed(2)}"/><path d="M${x-4} ${h}L${x+w/2} ${h-18}L${x+w+4} ${h}Z" fill="var(--brick)" opacity=".42"/>`;for(let k=x+14;k<x+w-14;k+=24)near+=`<rect x="${k}" y="${h+16}" width="10" height="16" fill="var(--bg)" opacity=".55"/>`}x+=w+6}
+g+=near;
+// portici
+g+=`<rect x="0" y="404" width="1440" height="16" fill="var(--ink)" opacity=".2"/>`;
+sc.innerHTML=g;}
+
+
+const desk=`<rect width="600" height="440" fill="var(--stone)"/>
+<rect x="0" y="300" width="600" height="140" fill="var(--soft)" opacity=".35"/>
+<rect x="0" y="300" width="600" height="8" fill="var(--ink)" opacity=".15"/>
+<rect x="420" y="40" width="130" height="190" fill="var(--bg)" stroke="var(--line)" stroke-width="6"/>
+<path d="M440 210l30-50 24 30 16-20 30 40Z" fill="var(--brick)" opacity=".3"/>
+<ellipse cx="250" cy="372" rx="210" ry="22" fill="var(--ink)" opacity=".12"/>
+<path d="M60 360L110 250H260L250 360Z" fill="var(--bg)"/><path d="M250 360L260 250H410L440 360Z" fill="var(--bg)"/>
+<path d="M250 360L260 250L262 360Z" fill="var(--line)"/>
+${[0,1,2,3,4,5].map(i=>`<path d="M${108-i*8} ${272+i*14}H${248-i*1}" stroke="var(--line)" stroke-width="3"/><path d="M${270+i*2} ${272+i*14}H${400+i*6}" stroke="var(--line)" stroke-width="3"/>`).join("")}
+<path d="M310 300h80" stroke="var(--brick)" stroke-width="3"/>
+<rect x="470" y="300" width="90" height="62" rx="6" fill="var(--ink)" opacity=".85"/>
+<rect x="480" y="308" width="70" height="14" rx="2" fill="var(--bg)" opacity=".8"/>
+${[0,1,2,3].map(c=>[0,1].map(r=>`<rect x="${482+c*17}" y="${330+r*14}" width="12" height="9" rx="2" fill="var(--bg)" opacity=".55"/>`).join("")).join("")}
+<g transform="translate(110 400)"><rect x="-6" y="-70" width="12" height="46" rx="6" fill="var(--ink)" opacity=".8"/><rect x="-22" y="-26" width="44" height="18" rx="3" fill="var(--brick)"/></g>
+<path d="M300 400l140-30" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/><path d="M436 371l10-2" stroke="var(--brick)" stroke-width="6" stroke-linecap="round"/>`;
+document.querySelectorAll("svg.desk").forEach(e=>e.innerHTML=desk);
+const mesi=["Mar","Apr","Mag","Giu","Lug","Ott","Nov"],cal=document.querySelector("svg.cal");
+if(cal)cal.innerHTML=`<rect width="600" height="300" rx="6" fill="var(--stone)"/>`+mesi.map((m,i)=>{const x=24+i*80;return `<rect x="${x}" y="40" width="68" height="${150+(i%3)*30}" rx="4" fill="var(--bg)" stroke="var(--line)"/><rect x="${x}" y="40" width="68" height="26" rx="4" fill="var(--ink)" opacity=".85"/><text x="${x+34}" y="58" text-anchor="middle" font-size="14" font-weight="600" fill="var(--bg)">${m}</text>`+[0,1,2,3,4].map(k=>`<rect x="${x+10}" y="${80+k*20}" width="48" height="8" rx="2" fill="${(k+i)%4===0?"var(--brick)":"var(--line)"}"/>`).join("")}).join("")+`<rect x="24" y="262" width="552" height="4" fill="var(--brick)" opacity=".5"/>`;
+
+}
+</script>
+</body>
+</html>

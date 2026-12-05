@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy e cookie · Studio Caiti</title>
+<meta name="robots" content="index,follow">
+<meta name="description" content="Informativa privacy e cookie del sito dello Studio Dott. Claudio Caiti.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:200 900;font-display:swap;src:url(/fonts/source-sans-3.woff2) format("woff2")}
+@font-face{font-family:Spectral;font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/spectral-500.woff2) format("woff2")}
+@font-face{font-family:Spectral;font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/spectral-600.woff2) format("woff2")}
+</style>
+<style>
+/* VOICE formale, sobrio, affidabile: pochi colori, molta aria
+   IDEA la carta intestata di uno studio professionale modenese: intestazione, registro, timbro
+   PICTURE profilo di Modena (Ghirlandina e Duomo) in pietra e mattone, in fondo un registro aperto
+   COLOUR bianco, inchiostro blu-ardesia #1d2b3a, pietra #e9e4da, mattone #a5402d come unico accento
+   TYPE Spectral 600 per i titoli + Source Sans 3 per il testo
+   LAYOUT intestazione con nav; scena a tutta larghezza col nome nell'angolo; sotto, colonne di contenuto; al telefono tutto in colonna */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14191f);--ink:light-dark(#1d2b3a,#e8e6e1);--soft:light-dark(#4a5866,#aeb6bf);--stone:light-dark(#e9e4da,#232a32);--line:light-dark(#d8d2c6,#36404b);--brick:light-dark(#a5402d,#e0846f);--band:light-dark(#1d2b3a,#0d1116);--onband:#f3efe7;--hl:light-dark(#fff1b8,#5a4b12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--brick)}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:.5em}
+h3{font-size:22px;margin-bottom:.4em}
+p{margin:0 0 1em;max-width:68ch}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.preview{background:var(--hl);color:var(--ink);font-size:15px;padding:10px max(5vw,16px);text-align:center}
+.preview b{font-weight:600}
+.tbc{background:var(--hl);border-bottom:2px dotted var(--brick);padding:0 4px;border-radius:2px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:12px max(5vw,16px);max-width:calc(1240px + 10vw);margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand svg{flex:none}
+.brand b{font-family:Spectral,Georgia,serif;font-size:20px;font-weight:600;display:block;line-height:1.1}
+.brand small{font-size:14px;color:var(--soft)}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--ink);text-decoration:none;padding:10px 14px;border-radius:4px;font-weight:600;font-size:16px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{background:var(--stone)}
+nav a[aria-current=page]{color:var(--brick);box-shadow:inset 0 -2px 0 var(--brick);border-radius:0}
+a:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+.hero{position:relative;background:var(--stone);overflow:hidden}
+.scene{display:block;width:100%;height:clamp(260px,34vw,420px)}
+.hero .cap{position:absolute;left:max(5vw,16px);top:clamp(24px,4vw,56px);max-width:min(560px,60%)}
+.hero .cap p{font-size:19px;color:var(--soft);margin-top:.6em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:10px 20px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--brick)}
+.btn.p{background:var(--brick);color:#fff}
+.btn.s{color:var(--brick);background:transparent}
+.cred{background:var(--band);color:var(--onband)}
+.cred .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px 40px}
+.cred div{border-left:2px solid var(--brick);padding-left:16px}
+.cred b{display:block;font-family:Spectral,Georgia,serif;font-size:21px;font-weight:600}
+.cred span{font-size:15px;opacity:.85}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px 56px}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.svc a,.svc article{background:var(--bg);padding:24px;color:var(--ink);text-decoration:none;display:block}
+.svc a:hover h3{color:var(--brick)}
+.svc svg,.sv svg{display:block;margin-bottom:14px}
+.svc p{font-size:16px;color:var(--soft);margin:0}
+.lead{font-size:20px;color:var(--soft);max-width:60ch}
+.sv{display:grid;grid-template-columns:72px minmax(0,1fr);gap:8px 28px;padding-block:32px;border-top:1px solid var(--line)}
+.sv ul{margin:0;padding-left:1.1em;columns:2 280px;column-gap:40px}
+.sv li{margin-bottom:6px;break-inside:avoid}
+.stamp{border:2px solid var(--brick);color:var(--brick);border-radius:6px;padding:16px 20px;display:inline-block;font-family:Spectral,Georgia,serif;transform:rotate(-1.5deg);margin-top:8px}
+.stamp b{display:block;font-size:20px}
+.facts{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 24px}
+.facts dt{color:var(--soft);font-size:15px;padding-top:2px}
+.facts dd{margin:0;font-weight:600}
+.facts dd a{overflow-wrap:anywhere}
+.nowrap{white-space:nowrap}
+.card{background:var(--stone);border-radius:6px;padding:24px}
+.map{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line)}
+.note{font-size:15px;color:var(--soft)}
+.closing{background:var(--stone)}
+.closing .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+footer{background:var(--band);color:var(--onband);font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px 40px}
+footer a{color:var(--onband)}
+footer b{display:block;font-family:Spectral,Georgia,serif;font-size:18px;margin-bottom:6px}
+footer .tbc{color:var(--ink)}
+.ill{display:block;width:100%;height:auto;border-radius:6px}
+.photo{position:relative;margin-bottom:20px}
+.photo figcaption{position:absolute;left:12px;bottom:12px;font-size:14px}
+.view{display:none}.view.on{display:block}
+@media(max-width:720px){.hero .cap{position:static;max-width:none;padding:28px max(5vw,16px) 0}.scene{height:220px}nav a{padding:8px 10px;font-size:15px}.sv{grid-template-columns:1fr}.facts{grid-template-columns:1fr;gap:2px}.facts dd{margin-bottom:10px}}
+@media(prefers-reduced-motion:no-preference){.sun{animation:rise 2.4s ease-out both}}
+@keyframes rise{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+</style>
+<link rel="canonical" href="https://www.studiocaiti-commercialista.it/privacy/">
+<meta name="robots" content="noindex,follow">
+</head>
+<body>
+
+<header>
+ <div class="bar">
+  <a class="brand" href="/" aria-label="Studio Dott. Claudio Caiti, home">
+   <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect x="1" y="1" width="42" height="42" rx="4" fill="none" stroke="var(--brick)" stroke-width="2"/><text x="22" y="29" text-anchor="middle" font-family="Spectral,Georgia,serif" font-weight="600" font-size="19" fill="var(--ink)">CC</text></svg>
+   <span><b>Dott. Claudio Caiti</b><small>Dottore Commercialista · Revisore Legale</small></span>
+  </a>
+  <nav aria-label="Menu principale">
+   <a href="/">Home</a><a href="/chi-sono/">Chi sono</a><a href="/servizi/">Servizi</a><a href="/contatti/">Contatti</a>
+  </nav>
+ </div>
+</header>
+<main class="band"><div class="wrap" style="max-width:760px">
+<h1 style="margin-bottom:.6em">Informativa privacy e cookie</h1>
+<p class="note">Ai sensi degli artt. 13 e 14 del Regolamento (UE) 2016/679 (GDPR). Ultimo aggiornamento: dicembre 2026.</p>
+<h2 style="font-size:26px;margin-top:1.2em">Titolare del trattamento</h2>
+<p>Dott. Claudio Caiti, Viale Reiter n. 54, 41121 Modena. Email <a href="mailto:dott.caiti.commercialista@gmail.com">dott.caiti.commercialista@gmail.com</a>, PEC <a href="mailto:claudio.caiti@pec.it">claudio.caiti@pec.it</a>.</p>
+<h2 style="font-size:26px;margin-top:1.2em">Quali dati raccoglie il sito</h2>
+<p>Il sito non contiene moduli, non richiede registrazione e non usa strumenti di statistica o di profilazione.</p>
+<p><b>Dati di navigazione.</b> Il servizio che ospita il sito (GitHub Pages, fornito da GitHub, Inc.) registra in modo automatico dati tecnici come l'indirizzo IP e l'orario delle richieste, per garantire il funzionamento e la sicurezza del servizio. Questi dati non sono usati dal titolare per identificare i visitatori. Per il trattamento effettuato da GitHub si rimanda alla <a href="https://docs.github.com/it/site-policy/privacy-policies/github-general-privacy-statement">informativa di GitHub</a>.</p>
+<p><b>Dati inviati volontariamente.</b> Se scrive allo studio per email, PEC o telefono, i dati che comunica (nome, recapiti, contenuto del messaggio) sono usati solo per rispondere alla richiesta e, se richiesto, per fissare un appuntamento. La base giuridica è l'esecuzione di misure precontrattuali su sua richiesta (art. 6, par. 1, lett. b GDPR). I dati sono conservati per il tempo necessario a gestire la richiesta, salvo l'eventuale successivo conferimento di un incarico professionale.</p>
+<h2 style="font-size:26px;margin-top:1.2em">Cookie</h2>
+<p>Questo sito non usa cookie, né tecnici né di profilazione, e non carica contenuti da servizi di terze parti. Per questo non viene mostrato alcun banner cookie. I link a Google Maps, a WhatsApp e alla pagina delle recensioni Google aprono servizi esterni, che applicano la propria informativa. Se sceglie di scrivere allo studio su WhatsApp, il messaggio è trattato anche da WhatsApp (Meta Platforms Ireland Ltd.).</p>
+<h2 style="font-size:26px;margin-top:1.2em">Comunicazione dei dati</h2>
+<p>I dati non sono diffusi né ceduti a terzi. Possono essere trattati dai fornitori dei servizi tecnici usati dallo studio (hosting del sito, posta elettronica), in qualità di responsabili del trattamento.</p>
+<h2 style="font-size:26px;margin-top:1.2em">I suoi diritti</h2>
+<p>Può chiedere in ogni momento l'accesso ai suoi dati, la rettifica, la cancellazione, la limitazione del trattamento, la portabilità o opporsi al trattamento (artt. 15–22 GDPR), scrivendo ai recapiti indicati sopra. Ha inoltre diritto di proporre reclamo al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it">www.garanteprivacy.it</a>).</p>
+<p style="margin-top:2em"><a href="/">Torna alla home</a></p>
+</div></main>
+<footer class="band">
+ <div class="wrap">
+  <div><b>Studio Dott. Claudio Caiti</b>Dottore Commercialista e Revisore Legale<br>Viale Reiter n. 54, 41121 Modena</div>
+  <div><b>Dati professionali</b>ODCEC di Modena n. 1512<br>Revisore Legale n. 125905<br>P. IVA 04059020364</div>
+  <div><b>Recapiti</b>Tel. 059 223828 · Cell. 347 7539676<br><a href="mailto:dott.caiti.commercialista@gmail.com">dott.caiti.commercialista@gmail.com</a><br>PEC <a href="mailto:claudio.caiti@pec.it">claudio.caiti@pec.it</a></div>
+  <div><b>Note legali</b><a href="/privacy/">Privacy e cookie</a><br>Questo sito non usa cookie.</div>
+ </div>
+</footer>
+</body>
+</html>
