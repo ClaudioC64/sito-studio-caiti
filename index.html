@@ -46,10 +46,13 @@ nav a{color:var(--ink);text-decoration:none;padding:10px 14px;border-radius:4px;
 nav a:hover{background:var(--stone)}
 nav a[aria-current=page]{color:var(--brick);box-shadow:inset 0 -2px 0 var(--brick);border-radius:0}
 a:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
-.hero{position:relative;background:var(--stone);overflow:hidden}
-.scene{display:block;width:100%;height:clamp(260px,34vw,420px)}
-.hero .cap{position:absolute;left:max(5vw,16px);top:clamp(24px,4vw,56px);max-width:min(560px,60%)}
+.hero{display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr);background:var(--stone);min-height:min(78svh,620px)}
+.hero .cap{align-self:center;padding:clamp(32px,5vw,72px) clamp(20px,4vw,56px) clamp(32px,5vw,72px) max(5vw,16px)}
 .hero .cap p{font-size:19px;color:var(--soft);margin-top:.6em}
+.photo-hero{position:relative;margin:0;min-height:320px}
+.photo-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+.photo-hero figcaption{position:absolute;right:8px;bottom:8px;font-size:13px;background:rgba(0,0,0,.55);color:#fff;padding:3px 8px;border-radius:3px}
+.photo-hero figcaption a{color:#fff}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:10px 20px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--brick)}
 .btn.p{background:var(--brick);color:#fff}
@@ -90,7 +93,7 @@ footer .tbc{color:var(--ink)}
 .photo{position:relative;margin-bottom:20px}
 .photo figcaption{position:absolute;left:12px;bottom:12px;font-size:14px}
 .view{display:none}.view.on{display:block}
-@media(max-width:720px){.hero .cap{position:static;max-width:none;padding:28px max(5vw,16px) 0}.scene{height:220px}nav a{padding:8px 10px;font-size:15px}.sv{grid-template-columns:1fr}.facts{grid-template-columns:1fr;gap:2px}.facts dd{margin-bottom:10px}}
+@media(max-width:720px){.hero{grid-template-columns:1fr;min-height:0}.hero .cap{padding:28px max(5vw,16px)}.photo-hero{min-height:280px;order:-1}nav a{padding:8px 10px;font-size:15px}.sv{grid-template-columns:1fr}.facts{grid-template-columns:1fr;gap:2px}.facts dd{margin-bottom:10px}}
 @media(prefers-reduced-motion:no-preference){.sun{animation:rise 2.4s ease-out both}}
 @keyframes rise{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
 </style>
@@ -113,12 +116,15 @@ footer .tbc{color:var(--ink)}
 <!-- HOME -->
 <section class="view" id="v-home" data-v="home">
  <div class="hero">
-  <svg class="scene" id="scene" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
   <div class="cap">
    <h1>Studio del Dott. Claudio Caiti, commercialista a Modena</h1>
    <p>Consulenza fiscale, contabilità, dichiarazioni e revisione legale dei conti per privati, professionisti e imprese.</p>
    <div class="cta"><a class="btn p" href="#contatti">Fissa un appuntamento</a><a class="btn s" href="#servizi">I servizi</a></div>
   </div>
+  <figure class="photo-hero">
+   <img src="img/ghirlandina-duomo.jpg" srcset="img/ghirlandina-duomo-960.jpg 960w, img/ghirlandina-duomo.jpg 1920w" sizes="(max-width:720px) 100vw, 55vw" width="1920" height="1280" alt="La Torre Ghirlandina e l'abside del Duomo di Modena">
+   <figcaption>Foto: <a href="https://commons.wikimedia.org/wiki/File:Torre_Ghirlandina_e_Duomo_di_Modena_01.jpg">Francesco Morelli</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it">CC BY-SA 4.0</a></figcaption>
+  </figure>
  </div>
  <div class="band cred">
   <div class="wrap">
@@ -281,7 +287,7 @@ let jump=null;
 document.getElementById("svc-home").addEventListener("click",e=>{const a=e.target.closest("a[data-to]");if(a)jump=a.dataset.to});
 
 // scena: profilo di Modena
-const sc=document.getElementById("scene");
+const sc=document.getElementById("scene");if(sc){
 let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
 let g=`<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--stone)"/><stop offset="1" stop-color="var(--bg)"/></linearGradient></defs><rect width="1440" height="420" fill="url(#sky)"/>`;
 g+=`<circle class="sun" cx="1130" cy="120" r="54" fill="var(--brick)" opacity=".18"/>`;
@@ -297,7 +303,7 @@ x=-20;let near="";while(x<1440){const w=70+rnd()*90,h=330+rnd()*30;if(!(x>840&&x
 g+=near;
 // portici
 g+=`<rect x="0" y="404" width="1440" height="16" fill="var(--ink)" opacity=".2"/>`;
-sc.innerHTML=g;
+sc.innerHTML=g;}
 
 
 const desk=`<rect width="600" height="440" fill="var(--stone)"/>
