@@ -1,0 +1,33 @@
+name: scarica-foto
+on:
+  push:
+    paths: ['.github/workflows/scarica-foto.yml']
+permissions:
+  contents: write
+jobs:
+  scarica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scarica
+        run: |
+          set -e
+          sudo apt-get install -y imagemagick >/dev/null 2>&1 || true
+          B=https://upload.wikimedia.org/wikipedia/commons/thumb
+          UA="sito-studio-bot/1.0 (GitHub Actions)"
+          get(){ curl -fsSL -A "$UA" "$B/$2/1920px-$3" -o /tmp/$1.jpg; convert /tmp/$1.jpg -resize 1920x -strip -quality 80 img/$1.jpg; convert /tmp/$1.jpg -resize 960x -strip -quality 78 img/$1-960.jpg; }
+          get palazzo-ducale 9/9e Palazzo_Ducale_Modena_panoramica.jpg
+          get piazza-grande a/ad 2016-11-14_Salvetti_Modena_Piazza_Grande.jpg
+          get piazza-roma 9/9e Modena_Piazza_Roma_2.jpg
+          get scrivania 8/8a Overhead_desktop_workspace_%28Unsplash%29.jpg
+          get ufficio 0/00 Working_at_office_%28Unsplash%29.jpg
+          get appunti f/f0 Person_writing_in_notebook_while_using_laptop_at_a_modern_workspace.jpg
+          ls -la img
+          identify img/*.jpg
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add img
+          git commit -m "Aggiunge foto di Modena e di studio"
+          git push
