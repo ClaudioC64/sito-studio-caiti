@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Scarica
         run: |
-                    sudo apt-get install -y imagemagick >/dev/null 2>&1 || true
+          sudo apt-get install -y imagemagick >/dev/null 2>&1 || true
           B=https://upload.wikimedia.org/wikipedia/commons/thumb
           UA="sito-studio-bot/1.0 (GitHub Actions)"
           get(){ curl -fsSL -A "$UA" "https://commons.wikimedia.org/wiki/Special:FilePath/$3?width=1920" -o /tmp/$1.jpg || { echo "FALLITO $1"; return 0; }; convert /tmp/$1.jpg -resize 1920x -strip -quality 80 img/$1.jpg; convert /tmp/$1.jpg -resize 960x -strip -quality 78 img/$1-960.jpg; }
