@@ -89,6 +89,7 @@ footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,
 footer a{color:var(--onband)}
 footer b{display:block;font-family:Spectral,Georgia,serif;font-size:18px;margin-bottom:6px}
 footer .tbc{color:var(--ink)}
+.foto{margin:0}.foto img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:6px}.foto figcaption{font-size:13px;color:var(--soft);margin-top:6px}.foto figcaption a{color:inherit}.foto.wide img{aspect-ratio:16/6}
 .ill{display:block;width:100%;height:auto;border-radius:6px}
 .photo{position:relative;margin-bottom:20px}
 .photo figcaption{position:absolute;left:12px;bottom:12px;font-size:14px}
@@ -145,19 +146,7 @@ footer .tbc{color:var(--ink)}
     </div>
    </div>
    <div>
-    <svg class="ill" viewBox="0 0 520 260" role="img" aria-label="Illustrazione: ingresso dello studio" style="margin-bottom:16px">
-     <rect width="520" height="260" fill="var(--stone)"/>
-     <rect x="60" y="30" width="400" height="230" fill="var(--brick)" opacity=".28"/>
-     <rect x="60" y="30" width="400" height="14" fill="var(--brick)" opacity=".5"/>
-     <g fill="var(--bg)" opacity=".8"><rect x="95" y="70" width="60" height="80" rx="30"/><rect x="365" y="70" width="60" height="80" rx="30"/></g>
-     <rect x="210" y="110" width="100" height="150" rx="50" fill="var(--ink)" opacity=".8"/>
-     <rect x="258" y="130" width="4" height="130" fill="var(--bg)" opacity=".4"/>
-     <rect x="322" y="170" width="70" height="44" rx="3" fill="var(--bg)" stroke="var(--brick)" stroke-width="2"/>
-     <text x="357" y="190" text-anchor="middle" font-family="Spectral,Georgia,serif" font-size="13" font-weight="600" fill="var(--ink)">Studio</text>
-     <text x="357" y="206" text-anchor="middle" font-size="12" fill="var(--ink)">Dott. Caiti</text>
-     <text x="260" y="98" text-anchor="middle" font-family="Spectral,Georgia,serif" font-size="22" font-weight="600" fill="var(--ink)">54</text>
-     <rect x="0" y="248" width="520" height="12" fill="var(--ink)" opacity=".25"/>
-    </svg>
+    <figure class="foto" style="margin-bottom:16px"><img src="/img/piazza-roma.jpg" srcset="/img/piazza-roma-960.jpg 960w, /img/piazza-roma.jpg 1920w" sizes="(max-width:720px) 100vw, 50vw" width="1920" height="1192" alt="Piazza Roma nel centro di Modena" loading="lazy"><figcaption>Foto: <a href="https://commons.wikimedia.org/wiki/File:Modena_Piazza_Roma_2.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it">CC BY-SA 4.0</a></figcaption></figure>
     <svg class="map" viewBox="0 0 520 380" role="img" aria-label="Schema della posizione: Viale Reiter, a sud del centro storico di Modena">
      <rect width="520" height="380" fill="var(--stone)"/>
      <path d="M40 60 Q260 10 470 70 L490 250 Q300 300 60 260 Z" fill="none" stroke="var(--line)" stroke-width="14" stroke-linejoin="round"/>
